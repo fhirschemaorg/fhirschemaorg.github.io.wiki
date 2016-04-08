@@ -7,3 +7,6 @@ Welcome to the fhirschemaorg.github.io wiki!
 * The Power and Potential of GitHub Pages  https://konklone.com/post/the-power-and-potential-of-github-pages
 * OMG MDMI http://www.omg.org/spec/MDMI/
 * Schema.org (converted to SHACL by TopQuadrant) http://datashapes.org/schema
+* https://github.com/rawfunkmaharishi/rawfunkmaharishi.github.io
+* https://github.com/rawfunkmaharishi/rawfunkmaharishi.github.io/blob/master/gigs/_posts/HOW_TO_BOOK_THE_BAND.md
+* http://rawfunkmaharishi.uk/blog/2015/01/19/linking-data/
