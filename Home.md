@@ -2,6 +2,9 @@ Welcome to the fhirschemaorg.github.io wiki!
 
 
 # Links
+* FHIR W5 Report http://hl7-fhir.github.io/w5.html
+* EHRS-FM-RLE_on_FHIR-W5_Analysis_Overview- http://wiki.hl7.org/images/8/88/EHRS-FM-RLE_on_FHIR-W5_Analysis_Overview-20150911.pdf
+* FHIR W5 Report https://chats.fhir.me/feeds/skype/committers.html
 * FHIR Scehma RDFa file: https://raw.githubusercontent.com/crDDI/schemaorg/sdo-deimos/data/ext/fhir/fhir_core.rdfa
 * RDFa 1.1 Distiller and Parser https://www.w3.org/2012/pyRdfa/Overview.html
 * The Power and Potential of GitHub Pages  https://konklone.com/post/the-power-and-potential-of-github-pages
